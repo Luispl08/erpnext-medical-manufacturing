@@ -1,0 +1,40 @@
+{
+    "project_name": "KDMedical - ERPNext Manufactura Médica",
+    "description": "Entorno de desarrollo para ERPNext personalizado para manufactura de insumos médicos (ISO 13485 / FDA 21 CFR Part 11)",
+    "remote_ssh": {
+        "host": "WSL-ERPNext",
+        "hostname": "127.0.0.1",
+        "port": 2222,
+        "user": "frappe-user",
+        "identity_file": "C:\\Users\\luisa\\.ssh\\id_ed25519_wsl_frappe",
+        "remote_workspace": "/home/frappe-user/mi-bench"
+    },
+    "erpnext": {
+        "version": "15.111.0",
+        "frappe_version": "15.111.0",
+        "site": "erp.localhost",
+        "admin_user": "Administrator",
+        "admin_password": "admin",
+        "db_type": "mariadb",
+        "db_root_password": "root",
+        "web_url": "http://localhost:8000",
+        "developer_mode": true
+    },
+    "custom_app": {
+        "name": "medical_manufacturing",
+        "path": "/home/frappe-user/mi-bench/apps/medical_manufacturing",
+        "modules_planned": [
+            "Clinical Specification Manager",
+            "Device History Record (DHR)",
+            "CAPA (Corrective and Preventive Action)",
+            "Electronic Signatures (21 CFR Part 11)",
+            "Quality Inspection Extensions"
+        ]
+    },
+    "wsl": {
+        "distribution": "Ubuntu-24.04",
+        "bench_path_linux": "/home/frappe-user/mi-bench",
+        "bench_path_windows": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\frappe-user\\mi-bench"
+    },
+    "services_startup_script": "start_erpnext_services.ps1"
+}
